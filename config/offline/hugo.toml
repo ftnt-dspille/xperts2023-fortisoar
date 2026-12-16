@@ -82,7 +82,7 @@ weight = 7
 
 [[menu.shortcuts]]
 name = "<i class='fas fa-file'></i> Lab CSV Document"
-url = "/docs/fortisoar-workshop-fortimail-users.csv"
+url = "docs/files/fortisoar-workshop-fortimail-users.csv"
 weight = 8
 
 [[menu.shortcuts]]
